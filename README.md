@@ -15,7 +15,7 @@ To write a YACC program to recognize a valid variable which starts with a letter
 8.	Enter a statement as input and the valid variables are identified as output.
 # PROGRAM
 
-## exp4_276.l
+## exp4_0097.l
 
 ```lex
 %{
@@ -36,7 +36,7 @@ int yywrap() {
 
 ```
 
-## exp4_276.Y
+## exp4_0097.Y
 
 ```lex
 %{
